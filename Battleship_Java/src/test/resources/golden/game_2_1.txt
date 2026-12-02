@@ -1,0 +1,699 @@
+=== STATKI ===
+Wybierz tryb (1 = klasyczny 10x10, 2 = szybki 6x6): Wybierz poziom komputera (1 = łatwy, 2 = trudny): 
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  ~ ~ ~ ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S S S ~ ~ ~ 
+ 2  ~ S S ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  S S S ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A5 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o ~ ~ ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S S S ~ ~ ~ 
+ 2  ~ S S ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  S S S ~ ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): W to pole już strzelałeś, spróbuj jeszcze raz.
+Twój strzał (np. B5): W to pole już strzelałeś, spróbuj jeszcze raz.
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: F3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o ~ ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S S S ~ ~ ~ 
+ 2  ~ S S ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ o 
+ 4  S S S ~ ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: F6 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S S S ~ ~ ~ 
+ 2  ~ S S ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ o 
+ 4  S S S ~ ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: B1 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S X S ~ ~ ~ 
+ 2  ~ S S ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ o 
+ 4  S S S ~ ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A2 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o ~ 
+ 2  ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S X S ~ ~ ~ 
+ 2  o S S ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ o 
+ 4  S S S ~ ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: B6 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S X S ~ ~ ~ 
+ 2  o S S ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ o 
+ 4  S S S ~ ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  ~ o ~ ~ ~ o 
+
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): TRAFIONY ZATOPIONY!
+Komputer strzela: A6 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S X S ~ ~ ~ 
+ 2  o S S ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ o 
+ 4  S S S ~ ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  o o ~ ~ ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: F2 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S X S ~ ~ ~ 
+ 2  o S S ~ ~ o 
+ 3  ~ ~ ~ ~ ~ o 
+ 4  S S S ~ ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  o o ~ ~ ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: B2 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ ~ ~ 
+ 2  o # S ~ ~ o 
+ 3  ~ ~ ~ ~ ~ o 
+ 4  S S S ~ ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  o o ~ ~ ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: C2 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ ~ ~ 
+ 2  o # X ~ ~ o 
+ 3  ~ ~ ~ ~ ~ o 
+ 4  S S S ~ ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  o o ~ ~ ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: E3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o ~ 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ ~ ~ 
+ 2  o # X ~ ~ o 
+ 3  ~ ~ ~ ~ o o 
+ 4  S S S ~ ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  o o ~ ~ ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: D4 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ ~ ~ 
+ 2  o # X ~ ~ o 
+ 3  ~ ~ ~ ~ o o 
+ 4  S S S o ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  o o ~ ~ ~ o 
+
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: B3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ ~ ~ 
+ 2  o # X ~ ~ o 
+ 3  ~ o ~ ~ o o 
+ 4  S S S o ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  o o ~ ~ ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: C3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ ~ ~ 
+ 2  o # X ~ ~ o 
+ 3  ~ o o ~ o o 
+ 4  S S S o ~ ~ 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  o o ~ ~ ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: F5 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ ~ ~ 
+ 2  o # X ~ ~ o 
+ 3  ~ o o ~ o o 
+ 4  S S S o ~ ~ 
+ 5  o ~ ~ ~ ~ o 
+ 6  o o ~ ~ ~ o 
+
+Twój strzał (np. B5): TRAFIONY!
+Komputer strzela: D6 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o X ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ ~ ~ 
+ 2  o # X ~ ~ o 
+ 3  ~ o o ~ o o 
+ 4  S S S o ~ ~ 
+ 5  o ~ ~ ~ ~ o 
+ 6  o o ~ o ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: E1 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o X o ~ 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ o ~ 
+ 2  o # X ~ ~ o 
+ 3  ~ o o ~ o o 
+ 4  S S S o ~ ~ 
+ 5  o ~ ~ ~ ~ o 
+ 6  o o ~ o ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: C6 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o X o o 
+ 4  ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ o ~ 
+ 2  o # X ~ ~ o 
+ 3  ~ o o ~ o o 
+ 4  S S S o ~ ~ 
+ 5  o ~ ~ ~ ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: D2 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o X o o 
+ 4  o ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ o ~ 
+ 2  o # X o ~ o 
+ 3  ~ o o ~ o o 
+ 4  S S S o ~ ~ 
+ 5  o ~ ~ ~ ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A4 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o X o o 
+ 4  o o ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ o ~ 
+ 2  o # X o ~ o 
+ 3  ~ o o ~ o o 
+ 4  X S S o ~ ~ 
+ 5  o ~ ~ ~ ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: C4 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o X o o 
+ 4  o o o ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ o ~ 
+ 2  o # X o ~ o 
+ 3  ~ o o ~ o o 
+ 4  X S X o ~ ~ 
+ 5  o ~ ~ ~ ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): TRAFIONY ZATOPIONY!
+Komputer strzela: B4 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o # o o 
+ 4  o o o # ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ o ~ 
+ 2  o # X o ~ o 
+ 3  ~ o o ~ o o 
+ 4  # # # o ~ ~ 
+ 5  o ~ ~ ~ ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): TRAFIONY!
+Komputer strzela: B5 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o # o o 
+ 4  o o o # X ~ 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ o ~ 
+ 2  o # X o ~ o 
+ 3  ~ o o ~ o o 
+ 4  # # # o ~ ~ 
+ 5  o o ~ ~ ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): TRAFIONY ZATOPIONY!
+Komputer strzela: D3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o # o o 
+ 4  o o o # # # 
+ 5  ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  S # S ~ o ~ 
+ 2  o # X o ~ o 
+ 3  ~ o o o o o 
+ 4  # # # o ~ ~ 
+ 5  o o ~ ~ ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A1 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o # o o 
+ 4  o o o # # # 
+ 5  o ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  # # S ~ o ~ 
+ 2  o # X o ~ o 
+ 3  ~ o o o o o 
+ 4  # # # o ~ ~ 
+ 5  o o ~ ~ ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o # o o 
+ 4  o o o # # # 
+ 5  o o ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  # # S ~ o ~ 
+ 2  o # X o ~ o 
+ 3  o o o o o o 
+ 4  # # # o ~ ~ 
+ 5  o o ~ ~ ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: D5 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o # o o 
+ 4  o o o # # # 
+ 5  o o o ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  # # S ~ o ~ 
+ 2  o # X o ~ o 
+ 3  o o o o o o 
+ 4  # # # o ~ ~ 
+ 5  o o ~ o ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: E2 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o # o o 
+ 4  o o o # # # 
+ 5  o o o o ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  # # S ~ o ~ 
+ 2  o # X o o o 
+ 3  o o o o o o 
+ 4  # # # o ~ ~ 
+ 5  o o ~ o ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: C5 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o # o o 
+ 4  o o o # # # 
+ 5  o o o o o ~ 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  # # S ~ o ~ 
+ 2  o # X o o o 
+ 3  o o o o o o 
+ 4  # # # o ~ ~ 
+ 5  o o o o ~ o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: E5 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o # o o 
+ 4  o o o # # # 
+ 5  o o o o o o 
+ 6  ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  # # S ~ o ~ 
+ 2  o # X o o o 
+ 3  o o o o o o 
+ 4  # # # o ~ ~ 
+ 5  o o o o o o 
+ 6  o o o o ~ o 
+
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: C1 – TRAFIONY ZATOPIONY
+
+=== KONIEC GRY ===
+  PLANSZA KOMPUTERA
+    A B C D E F 
+ 1  o o o o o o 
+ 2  # o o o o o 
+ 3  o o o # o o 
+ 4  o o o # # # 
+ 5  o o o o o o 
+ 6  o ~ S S S ~ 
+  TWOJA PLANSZA
+    A B C D E F 
+ 1  # # # ~ o ~ 
+ 2  o # # o o o 
+ 3  o o o o o o 
+ 4  # # # o ~ ~ 
+ 5  o o o o o o 
+ 6  o o o o ~ o 
+
+Wygrał komputer.
+Tryb: SZYBKI, poziom: EASY
+Twoje strzały: 31, trafienia: 5, celność: 16%
+Strzały komputera: 31

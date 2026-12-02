@@ -1,0 +1,2095 @@
+=== STATKI ===
+Wybierz tryb (1 = klasyczny 10x10, 2 = szybki 6x6): Wybierz poziom komputera (1 = łatwy, 2 = trudny): 
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ S S ~ ~ ~ 
+ 4  ~ ~ S S ~ S S ~ ~ ~ 
+ 5  ~ ~ S ~ ~ ~ S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ S ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ S ~ ~ S S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  S S ~ ~ ~ ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): Niepoprawne pole, spróbuj jeszcze raz.
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: D8 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ S S ~ ~ ~ 
+ 4  ~ ~ S S ~ S S ~ ~ ~ 
+ 5  ~ ~ S ~ ~ ~ S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ S ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ X ~ ~ S S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  S S ~ ~ ~ ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): W to pole już strzelałeś, spróbuj jeszcze raz.
+Twój strzał (np. B5): W to pole już strzelałeś, spróbuj jeszcze raz.
+Twój strzał (np. B5): TRAFIONY!
+Komputer strzela: D7 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o X ~ ~ ~ ~ ~ ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ S S ~ ~ ~ 
+ 4  ~ ~ S S ~ S S ~ ~ ~ 
+ 5  ~ ~ S ~ ~ ~ S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ S S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  S S ~ ~ ~ ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: E10 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o X o ~ ~ ~ ~ ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ S S ~ ~ ~ 
+ 4  ~ ~ S S ~ S S ~ ~ ~ 
+ 5  ~ ~ S ~ ~ ~ S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ S S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): TRAFIONY!
+Komputer strzela: J9 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o X o X ~ ~ ~ ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ S S ~ ~ ~ 
+ 4  ~ ~ S S ~ S S ~ ~ ~ 
+ 5  ~ ~ S ~ ~ ~ S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ S S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: G8 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o X o X o ~ ~ ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ S S ~ ~ ~ 
+ 4  ~ ~ S S ~ S S ~ ~ ~ 
+ 5  ~ ~ S ~ ~ ~ S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: F4 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o X o X o o ~ ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ S S ~ ~ ~ 
+ 4  ~ ~ S S ~ X S ~ ~ ~ 
+ 5  ~ ~ S ~ ~ ~ S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: F3 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o X o X o o o ~ ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ X S ~ ~ ~ 
+ 4  ~ ~ S S ~ X S ~ ~ ~ 
+ 5  ~ ~ S ~ ~ ~ S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: F5 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o X o X o o o o ~ ~ 
+ 2  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ X S ~ ~ ~ 
+ 4  ~ ~ S S ~ X S ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: E4 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o X o X o o o o o ~ 
+ 2  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ X S ~ ~ ~ 
+ 4  ~ ~ S S o X S ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: G4 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o X o X o o o o o o 
+ 2  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ X S ~ ~ ~ 
+ 4  ~ ~ S S o X X ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: F2 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o X o X o o o o o o 
+ 2  o ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ ~ X S ~ ~ ~ 
+ 4  ~ ~ S S o X X ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): TRAFIONY ZATOPIONY!
+Komputer strzela: E3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # ~ ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X S ~ ~ ~ 
+ 4  ~ ~ S S o X X ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: G3 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # o ~ ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X X ~ ~ ~ 
+ 4  ~ ~ S S o X X ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o S ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): TRAFIONY!
+Komputer strzela: G5 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # o X ~ ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ ~ 
+ 4  ~ ~ S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ ~ o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: D10 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # o X o ~ ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ ~ 
+ 4  ~ ~ S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ ~ ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: G10 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # o X o o ~ ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ ~ 
+ 4  ~ ~ S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: I7 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # o X o o o ~ ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  ~ ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ ~ 
+ 4  ~ ~ S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ o ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A1 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # o X o o o o ~ ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ ~ 
+ 4  ~ ~ S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ o ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: J3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # o X o o o o o ~ 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ o 
+ 4  ~ ~ S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ o ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: B4 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # o X o o o o o o 
+ 3  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ o 
+ 4  ~ o S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ o ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: C6 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # o X o o o o o o 
+ 3  o ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ o 
+ 4  ~ o S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # ~ ~ ~ ~ o ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: E7 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # o X o o o o o o 
+ 3  o o ~ ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ o 
+ 4  ~ o S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o ~ ~ ~ o ~ 
+ 8  ~ ~ ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: B8 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o X o o o o o o 
+ 2  o # o X o o o o o o 
+ 3  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  S ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ o 
+ 4  ~ o S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o ~ ~ ~ o ~ 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): TRAFIONY ZATOPIONY!
+Komputer strzela: A2 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # ~ ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ o 
+ 4  ~ o S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o ~ ~ ~ o ~ 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: F7 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o ~ ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ o 
+ 4  ~ o S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o ~ 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: J7 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o ~ ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ o 
+ 4  ~ o S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: D9 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o ~ ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ S ~ o X # ~ ~ o 
+ 4  ~ o S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: C3 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o ~ ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ ~ ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ X ~ o X # ~ ~ o 
+ 4  ~ o S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: C2 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o ~ 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ o ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ X ~ o X # ~ ~ o 
+ 4  ~ o S S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: C4 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ o ~ ~ X ~ ~ ~ ~ 
+ 3  ~ ~ X ~ o X # ~ ~ o 
+ 4  ~ o X S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): TRAFIONY ZATOPIONY!
+Komputer strzela: B3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ o ~ ~ X ~ ~ ~ ~ 
+ 3  ~ o X ~ o X # ~ ~ o 
+ 4  ~ o X S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: D3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o ~ ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ o ~ ~ X ~ ~ ~ ~ 
+ 3  ~ o X o o X # ~ ~ o 
+ 4  ~ o X S o X # ~ ~ ~ 
+ 5  ~ ~ S ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): TRAFIONY ZATOPIONY!
+Komputer strzela: C5 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # ~ ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ o ~ ~ X ~ ~ ~ ~ 
+ 3  ~ o # o o X # ~ ~ o 
+ 4  ~ o # S o X # ~ ~ ~ 
+ 5  ~ ~ # ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ ~ o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): TRAFIONY!
+Komputer strzela: C9 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X ~ ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ o ~ ~ X ~ ~ ~ ~ 
+ 3  ~ o # o o X # ~ ~ o 
+ 4  ~ o # S o X # ~ ~ ~ 
+ 5  ~ ~ # ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ o o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: I3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o ~ ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ o ~ ~ X ~ ~ ~ ~ 
+ 3  ~ o # o o X # ~ o o 
+ 4  ~ o # S o X # ~ ~ ~ 
+ 5  ~ ~ # ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ o o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: H4 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o ~ ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ o ~ ~ X ~ ~ ~ ~ 
+ 3  ~ o # o o X # ~ o o 
+ 4  ~ o # S o X # o ~ ~ 
+ 5  ~ ~ # ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ o o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: D2 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o ~ ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ o o ~ X ~ ~ ~ ~ 
+ 3  ~ o # o o X # ~ o o 
+ 4  ~ o # S o X # o ~ ~ 
+ 5  ~ ~ # ~ ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ o o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: D5 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o ~ ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ S ~ ~ ~ ~ 
+ 2  # ~ o o ~ X ~ ~ ~ ~ 
+ 3  ~ o # o o X # ~ o o 
+ 4  ~ o # S o X # o ~ ~ 
+ 5  ~ ~ # o ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ o o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: F1 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o ~ 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ # ~ ~ ~ ~ 
+ 2  # ~ o o ~ # ~ ~ ~ ~ 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ o o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: J2 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o ~ ~ ~ ~ # ~ ~ ~ ~ 
+ 2  # ~ o o ~ # ~ ~ ~ o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ o o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: B1 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ ~ 
+ 2  # ~ o o ~ # ~ ~ ~ o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o ~ o # ~ ~ ~ 
+ 6  ~ ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ o o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A6 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o ~ ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ ~ 
+ 2  # ~ o o ~ # ~ ~ ~ o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o ~ o # ~ ~ ~ 
+ 6  o ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ o o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: J1 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ ~ o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o ~ o # ~ ~ ~ 
+ 6  o ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ o o ~ ~ ~ ~ ~ o 
+10  S S ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): TRAFIONY!
+Komputer strzela: B10 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o o X ~ ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ ~ o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o ~ o # ~ ~ ~ 
+ 6  o ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ ~ o o ~ ~ ~ ~ ~ o 
+10  S X ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): TRAFIONY!
+Komputer strzela: B9 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o o X X ~ ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ ~ o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o ~ o # ~ ~ ~ 
+ 6  o ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ ~ o 
+10  S X ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A10 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o o X X o ~ ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ ~ o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o ~ o # ~ ~ ~ 
+ 6  o ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ ~ o 
+10  # # ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: E5 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o o X X o o ~ ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ ~ o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o o o # ~ ~ ~ 
+ 6  o ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ ~ o 
+10  # # ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: I2 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o o X X o o o ~ ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o o o # ~ ~ ~ 
+ 6  o ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S S ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ ~ o 
+10  # # ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: B7 – TRAFIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o o X X o o o o ~ 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o o o # ~ ~ ~ 
+ 6  o ~ o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S X ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ ~ o 
+10  # # ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: B6 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o o X X o o o o o 
+ 6  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o o o # ~ ~ ~ 
+ 6  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 7  S X ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ ~ o 
+10  # # ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A7 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o o X X o o o o o 
+ 6  o ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o o o # ~ ~ ~ 
+ 6  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ ~ o 
+10  # # ~ o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: C10 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o o X X o o o o o 
+ 6  o o ~ ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o o o # ~ ~ ~ 
+ 6  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ ~ o 
+10  # # o o o ~ o ~ ~ ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: I10 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # X o o o o o o 
+ 5  o o o X X o o o o o 
+ 6  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o o o # ~ ~ ~ 
+ 6  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ ~ o 
+10  # # o o o ~ o ~ o ~ 
+
+Twój strzał (np. B5): TRAFIONY ZATOPIONY!
+Komputer strzela: I9 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # X o o o o o 
+ 6  o o o # ~ ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o o o # ~ ~ ~ 
+ 6  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ o o 
+10  # # o o o ~ o ~ o ~ 
+
+Twój strzał (np. B5): TRAFIONY ZATOPIONY!
+Komputer strzela: H10 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # ~ ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  ~ ~ # o o o # ~ ~ ~ 
+ 6  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ o o 
+10  # # o o o ~ o o o ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A5 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o ~ ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ ~ ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  o ~ # o o o # ~ ~ ~ 
+ 6  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ o o 
+10  # # o o o ~ o o o ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: D1 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o ~ ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # S o # # o ~ ~ 
+ 5  o ~ # o o o # ~ ~ ~ 
+ 6  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ o o 
+10  # # o o o ~ o o o ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: D4 – TRAFIONY ZATOPIONY
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o ~ ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # # o # # o ~ ~ 
+ 5  o ~ # o o o # ~ ~ ~ 
+ 6  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ o o 
+10  # # o o o ~ o o o ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: H5 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o ~ 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ ~ ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ o o 
+10  # # o o o ~ o o o ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: H6 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ ~ o o 
+10  # # o o o ~ o o o ~ 
+
+Twój strzał (np. B5): TRAFIONY ZATOPIONY!
+Komputer strzela: H9 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  # ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  ~ o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ o o o 
+10  # # o o o ~ o o o ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A8 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  # o ~ ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  ~ o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  o o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ o o o 
+10  # # o o o ~ o o o ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: A4 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  # o o ~ ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  o o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o ~ ~ o o 
+ 8  o o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ o o o 
+10  # # o o o ~ o o o ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: G7 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  # o o o ~ ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # ~ ~ ~ o 
+ 2  # ~ o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  o o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o o ~ o o 
+ 8  o o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ o o o 
+10  # # o o o ~ o o o ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: B2 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  # o o o o ~ ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # ~ ~ ~ o 
+ 2  # o o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  o o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o o ~ o o 
+ 8  o o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ o o o 
+10  # # o o o ~ o o o ~ 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: J10 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  # o o o o o ~ ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # ~ ~ ~ o 
+ 2  # o o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  o o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o o ~ o o 
+ 8  o o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ o o o 
+10  # # o o o ~ o o o o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: G1 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  # o o o o o o ~ ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # o ~ ~ o 
+ 2  # o o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  o o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o o ~ o o 
+ 8  o o ~ # ~ ~ # S ~ ~ 
+ 9  ~ o o o ~ ~ ~ o o o 
+10  # # o o o ~ o o o o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: J8 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  # o o o o o o o ~ ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # o ~ ~ o 
+ 2  # o o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # ~ o o 
+ 4  o o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o o ~ o o 
+ 8  o o ~ # ~ ~ # S ~ o 
+ 9  ~ o o o ~ ~ ~ o o o 
+10  # # o o o ~ o o o o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: H3 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  # o o o o o o o o ~ 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # o ~ ~ o 
+ 2  # o o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # o o o 
+ 4  o o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o o ~ o o 
+ 8  o o ~ # ~ ~ # S ~ o 
+ 9  ~ o o o ~ ~ ~ o o o 
+10  # # o o o ~ o o o o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: I1 – PUDŁO
+
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  # o o o o o o o o o 
+ 8  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # o ~ o o 
+ 2  # o o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # o o o 
+ 4  o o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o o ~ o o 
+ 8  o o ~ # ~ ~ # S ~ o 
+ 9  ~ o o o ~ ~ ~ o o o 
+10  # # o o o ~ o o o o 
+
+Twój strzał (np. B5): PUDŁO
+Komputer strzela: H8 – TRAFIONY ZATOPIONY
+
+=== KONIEC GRY ===
+  PLANSZA KOMPUTERA
+    A B C D E F G H I J 
+ 1  o # o # o o o o o o 
+ 2  o # o # o o o o o o 
+ 3  o o o # o o o o o o 
+ 4  # o # # o o o o o o 
+ 5  o o o # # o o o o o 
+ 6  o o o # # o o o o o 
+ 7  # o o o o o o o o o 
+ 8  o ~ ~ ~ ~ S S S S ~ 
+ 9  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+10  ~ ~ ~ S ~ S S ~ ~ ~ 
+  TWOJA PLANSZA
+    A B C D E F G H I J 
+ 1  o o ~ o ~ # o ~ o o 
+ 2  # o o o ~ # ~ ~ o o 
+ 3  ~ o # o o # # o o o 
+ 4  o o # # o # # o ~ ~ 
+ 5  o ~ # o o o # o ~ ~ 
+ 6  o o o ~ ~ ~ ~ o ~ ~ 
+ 7  # # ~ # o o o ~ o o 
+ 8  o o ~ # ~ ~ # # ~ o 
+ 9  ~ o o o ~ ~ ~ o o o 
+10  # # o o o ~ o o o o 
+
+Wygrał komputer.
+Tryb: KLASYCZNY, poziom: HARD
+Twoje strzały: 71, trafienia: 13, celność: 18%
+Strzały komputera: 71
