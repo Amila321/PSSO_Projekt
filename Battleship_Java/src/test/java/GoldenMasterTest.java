@@ -48,8 +48,7 @@ class GoldenMasterTest {
         try {
             System.setIn(new ByteArrayInputStream(input.getBytes(StandardCharsets.UTF_8)));
             System.setOut(new PrintStream(buffer, true, StandardCharsets.UTF_8));
-            Game.RANDOM = new Random(seed);
-            new Game().start();
+            new Game(new Random(seed)).start();
         } finally {
             System.setIn(oldIn);
             System.setOut(oldOut);

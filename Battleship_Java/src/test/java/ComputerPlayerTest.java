@@ -13,16 +13,21 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class ComputerPlayerTest {
 
+    private Random random;
+
     @BeforeEach
     void ustawZiarno() {
-        Game.RANDOM = new Random(42);
+        random = new Random(42);
     }
 
     @ParameterizedTest(name = "poziom {0}")
     @ValueSource(strings = {"EASY", "HARD"})
     void komputerNigdyNieStrzelaDwaRazyWToSamoPoleIZostajeNaPlanszy(String difficulty) {
         int size = 6;
-        ComputerPlayer computer = new ComputerPlayer(difficulty, size);
+        ShootingStrategy strategy = difficulty.equals("EASY")
+                ? new RandomShootingStrategy(size, random)
+                : new HuntAndTargetStrategy(size, random);
+        ComputerPlayer computer = new ComputerPlayer(strategy);
         Set<String> shots = new HashSet<>();
 
         for (int i = 0; i < size * size; i++) {
@@ -36,7 +41,7 @@ class ComputerPlayerTest {
 
     @Test
     void trybTrudnyPoTrafieniuStrzelaWSasiedniePole() {
-        ComputerPlayer computer = new ComputerPlayer("HARD", 6);
+        ComputerPlayer computer = new ComputerPlayer(new HuntAndTargetStrategy(6, random));
         computer.reportResult(2, 2, "HIT");
 
         int[] shot = computer.nextShot();
@@ -48,7 +53,7 @@ class ComputerPlayerTest {
 
     @Test
     void trybTrudnyOstrzeliwujeWszystkichCzterechSasiadow() {
-        ComputerPlayer computer = new ComputerPlayer("HARD", 6);
+        ComputerPlayer computer = new ComputerPlayer(new HuntAndTargetStrategy(6, random));
         computer.reportResult(2, 2, "HIT");
 
         Set<String> shots = new HashSet<>();
@@ -61,7 +66,7 @@ class ComputerPlayerTest {
 
     @Test
     void trybTrudnyWRoguPlanszyNieWychodziPozaPlansze() {
-        ComputerPlayer computer = new ComputerPlayer("HARD", 6);
+        ComputerPlayer computer = new ComputerPlayer(new HuntAndTargetStrategy(6, random));
         computer.reportResult(0, 0, "HIT");
 
         Set<String> shots = new HashSet<>();
@@ -74,13 +79,11 @@ class ComputerPlayerTest {
 
     @Test
     void trybLatwyIgnorujeTrafienia() {
-        Game.RANDOM = new Random(7);
-        ComputerPlayer withHit = new ComputerPlayer("EASY", 6);
+        ComputerPlayer withHit = new ComputerPlayer(new RandomShootingStrategy(6, new Random(7)));
         withHit.reportResult(2, 2, "HIT");
         int[] a = withHit.nextShot();
 
-        Game.RANDOM = new Random(7);
-        ComputerPlayer withoutHit = new ComputerPlayer("EASY", 6);
+        ComputerPlayer withoutHit = new ComputerPlayer(new RandomShootingStrategy(6, new Random(7)));
         int[] b = withoutHit.nextShot();
 
         assertEquals(b[0], a[0]);

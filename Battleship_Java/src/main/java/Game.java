@@ -1,20 +1,25 @@
-import java.util.Random;
 import java.util.Scanner;
+import java.util.random.RandomGenerator;
 
 public class Game {
 
-    public static Random RANDOM = new Random();
+    private final RandomGenerator random;
 
     private Scanner scanner = new Scanner(System.in);
+    private BoardPrinter boardPrinter = new BoardPrinter(System.out);
 
     private Board playerBoard;
     private Board computerBoard;
     private ComputerPlayer computer;
-    private String mode;
+    private GameMode gameMode;
     private String difficulty;
     private int playerShots = 0;
     private int playerHits = 0;
     private int computerShots = 0;
+
+    public Game(RandomGenerator random) {
+        this.random = random;
+    }
 
     public void start() {
         System.out.println("=== STATKI ===");
@@ -48,50 +53,14 @@ public class Game {
         }
         difficulty = levelChoice.equals("1") ? "EASY" : "HARD";
 
-        switch (modeChoice) {
-            case "1" -> {
-                mode = "KLASYCZNY";
-                playerBoard = new Board(10);
-                playerBoard.placeShipRandomly(new Ship("Czteromasztowiec", 4));
-                playerBoard.placeShipRandomly(new Ship("Trójmasztowiec", 3));
-                playerBoard.placeShipRandomly(new Ship("Trójmasztowiec", 3));
-                playerBoard.placeShipRandomly(new Ship("Dwumasztowiec", 2));
-                playerBoard.placeShipRandomly(new Ship("Dwumasztowiec", 2));
-                playerBoard.placeShipRandomly(new Ship("Dwumasztowiec", 2));
-                playerBoard.placeShipRandomly(new Ship("Jednomasztowiec", 1));
-                playerBoard.placeShipRandomly(new Ship("Jednomasztowiec", 1));
-                playerBoard.placeShipRandomly(new Ship("Jednomasztowiec", 1));
-                playerBoard.placeShipRandomly(new Ship("Jednomasztowiec", 1));
+        gameMode = modeChoice.equals("1") ? new ClassicMode() : new QuickMode();
+        playerBoard = gameMode.createBoard(random);
+        computerBoard = gameMode.createBoard(random);
 
-                computerBoard = new Board(10);
-                computerBoard.placeShipRandomly(new Ship("Czteromasztowiec", 4));
-                computerBoard.placeShipRandomly(new Ship("Trójmasztowiec", 3));
-                computerBoard.placeShipRandomly(new Ship("Trójmasztowiec", 3));
-                computerBoard.placeShipRandomly(new Ship("Dwumasztowiec", 2));
-                computerBoard.placeShipRandomly(new Ship("Dwumasztowiec", 2));
-                computerBoard.placeShipRandomly(new Ship("Dwumasztowiec", 2));
-                computerBoard.placeShipRandomly(new Ship("Jednomasztowiec", 1));
-                computerBoard.placeShipRandomly(new Ship("Jednomasztowiec", 1));
-                computerBoard.placeShipRandomly(new Ship("Jednomasztowiec", 1));
-                computerBoard.placeShipRandomly(new Ship("Jednomasztowiec", 1));
-            }
-            case "2" -> {
-                mode = "SZYBKI";
-                playerBoard = new Board(6);
-                playerBoard.placeShipRandomly(new Ship("Trójmasztowiec", 3));
-                playerBoard.placeShipRandomly(new Ship("Dwumasztowiec", 2));
-                playerBoard.placeShipRandomly(new Ship("Dwumasztowiec", 2));
-                playerBoard.placeShipRandomly(new Ship("Jednomasztowiec", 1));
-
-                computerBoard = new Board(6);
-                computerBoard.placeShipRandomly(new Ship("Trójmasztowiec", 3));
-                computerBoard.placeShipRandomly(new Ship("Dwumasztowiec", 2));
-                computerBoard.placeShipRandomly(new Ship("Dwumasztowiec", 2));
-                computerBoard.placeShipRandomly(new Ship("Jednomasztowiec", 1));
-            }
-        }
-
-        computer = new ComputerPlayer(difficulty, playerBoard.getSize());
+        ShootingStrategy strategy = difficulty.equals("EASY")
+                ? new RandomShootingStrategy(playerBoard.getSize(), random)
+                : new HuntAndTargetStrategy(playerBoard.getSize(), random);
+        computer = new ComputerPlayer(strategy);
     }
 
 
@@ -99,7 +68,7 @@ public class Game {
         while (true) {
             System.out.print("Twój strzał (np. B5): ");
             String line = scanner.nextLine();
-            int[] target = computerBoard.parseCoordinate(line);
+            int[] target = CoordinateNotation.parse(line, computerBoard.getSize());
             if (target == null) {
                 System.out.println("Niepoprawne pole, spróbuj jeszcze raz.");
                 continue;
@@ -129,7 +98,7 @@ public class Game {
         computer.reportResult(shot[0], shot[1], result);
         computerShots++;
 
-        String coordinate = "" + (char) ('A' + shot[1]) + (shot[0] + 1);
+        String coordinate = CoordinateNotation.format(shot[0], shot[1]);
         String text;
         if (result.equals("MISS")) {
             text = "PUDŁO";
@@ -146,10 +115,10 @@ public class Game {
     private void printBoards() {
         System.out.println();
         System.out.println("  PLANSZA KOMPUTERA");
-        computerBoard.print(false);
+        boardPrinter.print(computerBoard, false);
         System.out.println();
         System.out.println("  TWOJA PLANSZA");
-        playerBoard.print(true);
+        boardPrinter.print(playerBoard, true);
         System.out.println();
     }
 
@@ -158,9 +127,9 @@ public class Game {
         System.out.println();
         System.out.println("=== KONIEC GRY ===");
         System.out.println("  PLANSZA KOMPUTERA");
-        computerBoard.print(true);
+        boardPrinter.print(computerBoard, true);
         System.out.println("  TWOJA PLANSZA");
-        playerBoard.print(true);
+        boardPrinter.print(playerBoard, true);
         System.out.println();
 
         if (winner.equals("GRACZ")) {
@@ -169,7 +138,7 @@ public class Game {
             System.out.println("Wygrał komputer.");
         }
         int accuracy = playerShots == 0 ? 0 : playerHits * 100 / playerShots;
-        System.out.println("Tryb: " + mode + ", poziom: " + difficulty);
+        System.out.println("Tryb: " + gameMode.getName() + ", poziom: " + difficulty);
         System.out.println("Twoje strzały: " + playerShots + ", trafienia: " + playerHits
                 + ", celność: " + accuracy + "%");
         System.out.println("Strzały komputera: " + computerShots);

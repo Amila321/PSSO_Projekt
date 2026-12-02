@@ -1,5 +1,6 @@
 import java.util.ArrayList;
 import java.util.List;
+import java.util.random.RandomGenerator;
 
 public class Board {
 
@@ -7,9 +8,11 @@ public class Board {
     private int size;
     private char[][] cells;
     private List<Ship> ships = new ArrayList<>();
+    private final RandomGenerator random;
 
-    public Board(int size) {
+    public Board(int size, RandomGenerator random) {
         this.size = size;
+        this.random = random;
         cells = new char[size][size];
         for (int r = 0; r < size; r++) {
             for (int c = 0; c < size; c++) {
@@ -46,9 +49,9 @@ public class Board {
 
     public boolean placeShipRandomly(Ship ship) {
         for (int attempt = 0; attempt < 10000; attempt++) {
-            boolean horizontal = Game.RANDOM.nextBoolean();
-            int row = Game.RANDOM.nextInt(size);
-            int col = Game.RANDOM.nextInt(size);
+            boolean horizontal = random.nextBoolean();
+            int row = random.nextInt(size);
+            int col = random.nextInt(size);
             if (placeShip(ship, row, col, horizontal)) {
                 return true;
             }
@@ -97,46 +100,7 @@ public class Board {
         return true;
     }
 
-
-
-    public void print(boolean showShips) {
-        System.out.print("    ");
-        for (int c = 0; c < size; c++) {
-            System.out.print((char) ('A' + c) + " ");
-        }
-        System.out.println();
-        for (int r = 0; r < size; r++) {
-            System.out.printf("%2d  ", r + 1);
-            for (int c = 0; c < size; c++) {
-                char ch = cells[r][c];
-                if (ch == 'S' && !showShips) {
-                    ch = '~';
-                }
-                System.out.print(ch + " ");
-            }
-            System.out.println();
-        }
-    }
-
-
-    public int[] parseCoordinate(String text) {
-        if (text == null) {
-            return null;
-        }
-        text = text.trim().toUpperCase();
-        if (text.length() < 2 || text.length() > 3) {
-            return null;
-        }
-        int col = text.charAt(0) - 'A';
-        int row;
-        try {
-            row = Integer.parseInt(text.substring(1)) - 1;
-        } catch (NumberFormatException e) {
-            return null;
-        }
-        if (row < 0 || row >= size || col < 0 || col >= size) {
-            return null;
-        }
-        return new int[]{row, col};
+    public char getCell(int row, int col) {
+        return cells[row][col];
     }
 }
